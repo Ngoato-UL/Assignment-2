@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NGOATO MAHANGO\\source\\repos\\UL\\AI\\ConsoleApp11\\ConsoleApp11\\ConsoleApp11.csproj": {}
+    "C:\\Users\\NGOATO MAHANGO\\source\\re\\ConsoleApp11\\ConsoleApp11.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NGOATO MAHANGO\\source\\repos\\UL\\AI\\ConsoleApp11\\ConsoleApp11\\ConsoleApp11.csproj": {
+    "C:\\Users\\NGOATO MAHANGO\\source\\re\\ConsoleApp11\\ConsoleApp11.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NGOATO MAHANGO\\source\\repos\\UL\\AI\\ConsoleApp11\\ConsoleApp11\\ConsoleApp11.csproj",
+        "projectUniqueName": "C:\\Users\\NGOATO MAHANGO\\source\\re\\ConsoleApp11\\ConsoleApp11.csproj",
         "projectName": "ConsoleApp11",
-        "projectPath": "C:\\Users\\NGOATO MAHANGO\\source\\repos\\UL\\AI\\ConsoleApp11\\ConsoleApp11\\ConsoleApp11.csproj",
+        "projectPath": "C:\\Users\\NGOATO MAHANGO\\source\\re\\ConsoleApp11\\ConsoleApp11.csproj",
         "packagesPath": "C:\\Users\\NGOATO MAHANGO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\NGOATO MAHANGO\\source\\repos\\UL\\AI\\ConsoleApp11\\ConsoleApp11\\obj\\",
+        "outputPath": "C:\\Users\\NGOATO MAHANGO\\source\\re\\ConsoleApp11\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
